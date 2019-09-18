@@ -1,6 +1,6 @@
 # Planetesimal Plugin
 
-Comprehensive, highly efficient and flexible atmospheric scattering render system for **Unreal Engine 4**
+Comprehensive, highly efficient and highly flexible atmospheric scattering render system for **Unreal Engine 4**
 
 Planetesimal is essentially a system of material functions, actor components, and supporting C++/Blueprint functions library, which enables physically correct atmospheric scattering render in your games and projects.
 

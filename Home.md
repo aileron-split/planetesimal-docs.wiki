@@ -29,6 +29,6 @@ The whole system is highly optimized for performance. Render fidelity is the hig
 * Blueprint API for sampling atmospheric properties in run-time
 * Full support for in-editor preview and design
 
-## Install Instructions
+## Getting Started
 
 ...

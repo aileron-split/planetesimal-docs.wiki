@@ -1,6 +1,3 @@
-Blueprints API
-==============
-
 Planetesimal Component
 ----------------------
 

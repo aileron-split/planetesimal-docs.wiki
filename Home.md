@@ -19,7 +19,8 @@ The whole system is highly optimized for performance. Render fidelity is the hig
 ## Features
 
 * Real-time high performance atmospheric scattering 
-* Realistic render of atmospheric gases, aerosols and ionized (emissive) gases
+* Realistic rendering of atmospheric gases, aerosols and ionized (emissive) gases
+* Full support for in-editor preview and design
 * Fully customizable and extensible atmospheric constituents database
 * Four atmospheric layers
 * Scalable set of material functions
@@ -27,7 +28,6 @@ The whole system is highly optimized for performance. Render fidelity is the hig
 * Precalculated maps stored as assets for fast run-time loading
 * Precalculated maps in-memory cache
 * Blueprint API for sampling atmospheric properties in run-time
-* Full support for in-editor preview and design
 
 ## Getting Started
 

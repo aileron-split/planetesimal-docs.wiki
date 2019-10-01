@@ -1,9 +1,9 @@
-Planetesimal Documentation
-==========================
+Planetesimal Plugin
+===================
 
-**Planetesimal Plugin** - comprehensive, highly efficient and highly flexible atmospheric scattering render system for **Unreal Engine 4**
+**Planetesimal Plugin** is a comprehensive, highly efficient and highly flexible atmospheric scattering render system for **Unreal Engine 4**
 
-Planetesimal is essentially a system of material functions, actor components, and supporting C++/Blueprint functions library, which enables physically correct atmospheric scattering render in your games and projects.
+_Planetesimal_ is essentially a system of material functions, actor components, and supporting C++/Blueprint functions library, which enables physically correct atmospheric scattering render in your games and projects.
 
 Available on [Unreal Engine Marketplace.](https://www.unrealengine.com/marketplace)
 

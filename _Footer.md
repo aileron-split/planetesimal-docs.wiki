@@ -1,1 +1,1 @@
- [Get Planetesimal]() - [About Planetesimal](Home) - [Getting Started](Getting-Started) - [Creator's Web Page](https://www.aileron.hr)
+ [Get Planetesimal]() - [About Planetesimal](Home) - [Getting Started](Getting-Started) - [Report an Issue](../../issues/new) - [Creator's Web Page](https://www.aileron.hr)

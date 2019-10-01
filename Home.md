@@ -34,5 +34,5 @@ Features
 * Blueprint API for sampling atmospheric properties in run-time
 
 
-See the full [Features](images/Features.txt) list.
+See the full [Features](Features) list.
 

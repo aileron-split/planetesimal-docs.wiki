@@ -46,7 +46,7 @@ Getting Started
 TODO Getting the plugin from the Marketplace
 
 
-#### 2. Add the Plugin to Your Poject
+#### 2. Add the Plugin to Your Project
 
 ##### Using Epic Games Launcher
 
@@ -64,13 +64,13 @@ TODO Copy the plugin into a project
 
 First we need a light source we can track. In essence this is just any actor implementing the *Star Map Interface* so the system can obtain info about Sun's location and color.
 
-In the *Planetesimal* plugin *Content* directory there is a template for the Star Map actor named *BP_StarMap_Template *(**/Planetesimal/Blueprint_Templates/BP_StarMap_Template**) which you can just place in your level right away.
+In the *Planetesimal* plugin *Content* directory there is a template for the Star Map actor named *BP_StarMap_Template*(**/Planetesimal/Blueprint_Templates/BP_StarMap_Template**) which you can just place in your level right away.
 
 ![](images/Home/pasted_image002.png)
 
-(NOTE: You might need to enable *Show Plugin Content *in Content Browser's *View Options.)*
+(NOTE: You might need to enable *Show Plugin Content* in Content Browser's *View Options*.)
 
-Alternatively, you can implement the interface yourself by folowing the steps in [Implementing Star Map Interface.](images/ImplementingStarMapInterface.txt)
+Alternatively, you can implement the interface yourself by following the steps in [Implementing Star Map Interface.](images/ImplementingStarMapInterface.txt)
 
 #### 2) Add Planetesimal Component to actor class
 
@@ -98,7 +98,7 @@ All objects within the atmospheric cloud effect need to have a material which im
 
 Everything is set up by now. The only thing left is to propagate material parameters from the core *Planetesimal Component* to the materials using them. There are several approaches available for that but the easiest one is via the *Planetesimal Material Component* which is in essence an utility for dispatching material parameters to dynamic material instances which need them.
 
-Just add the *Planetesimal Material Component* to an actor with meshes, instantiate it in your level, select the actor containg the core *Planetesimal Component*, and switch the *Material Registration Method* to *"Register All"*.
+Just add the *Planetesimal Material Component* to an actor with meshes, instantiate it in your level, select the actor containing the core *Planetesimal Component*, and switch the *Material Registration Method* to *"Register All"*.
 
 
 

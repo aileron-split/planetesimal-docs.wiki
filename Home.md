@@ -64,7 +64,7 @@ TODO Copy the plugin into a project
 
 First we need a light source we can track. In essence this is just any actor implementing the *Star Map Interface* so the system can obtain info about Sun's location and color.
 
-In the *Planetesimal* plugin *Content* directory there is a template for the Star Map actor named *BP_StarMap_Template*(**/Planetesimal/Blueprint_Templates/BP_StarMap_Template**) which you can just place in your level right away.
+In the *Planetesimal* plugin *Content* directory there is a template for the Star Map actor named *BP_StarMap_Template* (**/Planetesimal/Blueprint_Templates/BP_StarMap_Template**) which you can just place in your level right away.
 
 ![](images/Home/pasted_image002.png)
 

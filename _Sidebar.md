@@ -19,18 +19,10 @@
 3. [Interfaces](Blueprints-API#interfaces)
 4. [Blueprint Functions Library](Blueprints-API#blueprint-functions-library)
 #### 5) [How-to](How-to)
-
-[Implementing Star Map Interface](Implementing-Star-Map-Interface)
-
-[Manual Updates and Animations](Manual-Updates-and-Animations)
-
-[Rendering Opaque Sky](Rendering-Opaque-Sky)
-
-[Resolving Double Intensity](Resolving-Double-Intensity)
-
-[Using Scene Color Translucency](Using-Scene-Color-Translucency)
-
-[Using Surface Illumination](Using-Surface-Illumination)
-
-[Using Texture Tinting](Using-Texture-Tinting)
-
+* [Implementing Star Map Interface](Implementing-Star-Map-Interface)
+* [Manual Updates and Animations](Manual-Updates-and-Animations)
+* [Rendering Opaque Sky](Rendering-Opaque-Sky)
+* [Resolving Double Intensity](Resolving-Double-Intensity)
+* [Using Scene Color Translucency](Using-Scene-Color-Translucency)
+* [Using Surface Illumination](Using-Surface-Illumination)
+* [Using Texture Tinting](Using-Texture-Tinting)

@@ -10,6 +10,7 @@
 1. [Planetesimal Component](User-Interface#planetesimal-component)
 2. [Planetesimal Material Component](User-Interface#planetesimal-material-component)
 3. [Planetesimal Plugin Settings](User-Interface#planetesimal-plugin-settings)
+4. [Atmospheric Constituents Database](User-Interface#atmospheric-constituents-database)
 #### 3) [Material Functions Library](Material-Functions-Library)
 1. [Planetesimal Surface Material Functions](Material-Functions-Library#planetesimal-surface-material-functions)
 2. [Planetesimal Sky Material Functions](Material-Functions-Library#planetesimal-sky-material-functions)

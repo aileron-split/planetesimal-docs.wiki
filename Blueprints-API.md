@@ -108,7 +108,9 @@ Store rho map cache as asset for fast loading. Map are stored as texture assets 
 Planetesimal Material Component
 -------------------------------
 
-Utility component for setting up dynamic material instances in both the editor and in game. NOTE: Use of this component is optional. The atmospheric scattering effect can be set up without it. 
+Utility component for setting up dynamic material instances in both the editor and in game. 
+
+NOTE: Use of this component is optional. The atmospheric scattering effect can be set up without it. 
 
 ### Using Manual Dynamic Material Instances
 

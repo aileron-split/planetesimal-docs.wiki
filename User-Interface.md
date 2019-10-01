@@ -312,7 +312,7 @@ Planetesimal Plugin comes with a default database in form of three predefined Da
 
 ### Atmospheric Gases Database
 
-Data Table asset based on *AtmosphericGas* row structure. Optical properties include Absorption and Scattering Function Components, while the Molar Mass enables the Planetesimal Component to calculate physically correct atmosphere extent and gradient (based on average Molar Mass of atmospheric gasses together with Mean Temperature and Surface Gravity).
+Data Table asset based on *AtmosphericGas* row structure. Optical properties include Absorption and Scattering Function Components, while the Molar Mass enables the Planetesimal Component to calculate physically correct atmosphere extent and gradient (based on average Molar Mass of atmospheric gases together with _Mean Temperature_ and _Surface Gravity_).
 
 ![](images/User_Interface/pasted_image015.png)
 

@@ -298,3 +298,34 @@ Project wide settings for Planetesimal Plugin.
 ### Maps Cache Directory [Name=/Game/Planetesimal/Cache]
 
 Project content directory for storing cached Planetesimal rho maps.
+
+
+
+Atmospheric Constituents Database
+---------------------------------
+
+*Atmospheric Constituents Database* is a collection of optical properties for various gases and particles that can be found in planet atmospheres. It consists of Data Table assets with three types of Data Table Row Structures: *AtmosphericGas*, *Aerosol*, and *EmissiveComponent*.
+
+Planetesimal Plugin comes with a default database in form of three predefined Data Table assets, one for each atmospheric constituent type, but they can be freely expanded, edited or replaced to produce a different visual style.
+
+![](images/User_Interface/pasted_image013.png)
+
+### Atmospheric Gases Database
+
+Data Table asset based on *AtmosphericGas* row structure. Optical properties include Absorption and Scattering Function Components, while the Molar Mass enables the Planetesimal Component to calculate physically correct atmosphere extent and gradient (based on average Molar Mass of atmospheric gasses together with Mean Temperature and Surface Gravity).
+
+![](images/User_Interface/pasted_image015.png)
+
+### Aerosols Database
+
+Data Table asset based on *Aerosol* row structure. Optical properties include Absorption and Scattering Function Components.
+
+![](images/User_Interface/pasted_image016.png)
+
+### Emissive (Ionized) Gases Database
+
+Data Table asset based on *EmissiveComponent* row structure. The simplest of the three with only Emissive Spectrum defining it's optical properties.
+
+
+![](images/User_Interface/pasted_image017.png)
+

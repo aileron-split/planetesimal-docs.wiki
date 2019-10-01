@@ -1,11 +1,11 @@
 ### Planetesimal Documentation
 
-#### 1) [Introduction]()
-1. [About]()
-2. [Features]()
-3. [Getting Started]()
-    1. [Plugin Installation]()
-    2. [Minimal Example]()
+#### 1) [Introduction](Home)
+1. [About](Home#About)
+2. [Features](Features)
+3. [Getting Started](GettingStarted)
+    1. [Plugin Installation](GettingStarted)
+    2. [Minimal Example](GettingStarted)
 #### 2) [User Interface]()
 1. [Planetesimal Component]()
 2. [Planetesimal Material Component]()

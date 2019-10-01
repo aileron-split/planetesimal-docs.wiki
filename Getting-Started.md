@@ -30,7 +30,7 @@ In the *Planetesimal* plugin *Content* directory there is a template for the Sta
 
 (NOTE: You might need to enable *Show Plugin Content* in Content Browser's *View Options*.)
 
-Alternatively, you can implement the interface yourself by following the steps in [Implementing Star Map Interface.](images/ImplementingStarMapInterface.txt)
+Alternatively, you can implement the interface yourself by following the steps in [Implementing Star Map Interface](Implementing-Star-Map-Interface).
 
 #### 2) Add Planetesimal Component to actor class
 

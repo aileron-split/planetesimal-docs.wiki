@@ -32,6 +32,6 @@ Typically all you need is to bind the callback to your event dispatcher, but you
 
 ![](images/ImplementingStarMapInterface/pasted_image003.png)
 
-With this setup you'll be able to call the event dispatcher with the new updated Sun's color and location, and broadcast that information throughout the system.
+With this setup you'll be able to call the event dispatcher with the new updated Sun's color and location, which will broadcast that information throughout the system.
 
 

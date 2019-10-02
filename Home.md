@@ -3,7 +3,7 @@ Planetesimal Plugin
 
 A comprehensive, highly efficient and highly flexible atmospheric scattering render system for **Unreal Engine 4**.
 
-_Planetesimal_ is essentially a system of material functions, actor components, and supporting C++/Blueprint functions library, which enables physically correct atmospheric scattering render in your games and projects.
+_Planetesimal_ is a system of material functions, actor components, and supporting C++/Blueprint functions library, which enables physically correct atmospheric scattering rendering in your games and projects.
 
 Available on [Unreal Engine Marketplace.](https://www.unrealengine.com/marketplace)
 
@@ -16,14 +16,14 @@ All properties of the underlying system are exposed to blueprint scripting so at
 
 Default atmospheric constituent database comes in form of simple data table assets so it can be modified or extended to achieve any physically correct or surreal and artistic visual style.
 
-The whole system is highly optimized for performance. Render fidelity is the highest possible which still meets the VR frame rate requirements. However, the material function library is made modular with scalability in mind so it is possible to achieve even higher fidelity with the same framework if needed. Precalculated atmospheric scattering data is cached in memory for in-editor performance, but can also optionally be saved as project data assets to speed up the game startup time.
+The whole system is highly optimized for performance. Render fidelity is the highest possible which still meets the VR frame rate requirements. However, the material function library is made modular with scalability in mind so it is possible to achieve even higher fidelity with the same framework if needed. Precalculated atmospheric scattering data is cached in memory for in-editor performance, but can also be saved as project data assets to speed up the game startup time.
 
 Features
 --------
 
 
 * Real-time high performance atmospheric scattering
-* Realistic render of atmospheric gases, aerosols and ionized (emissive) gases
+* Realistic rendering of atmospheric gases, aerosols and ionized (emissive) gases
 * Full support for in-editor preview and design
 * Fully customizable and extensible atmospheric constituents database
 * Four atmospheric layers

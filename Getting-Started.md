@@ -34,7 +34,7 @@ Alternatively, you can implement the interface yourself by following the steps i
 
 #### 2) Add Planetesimal Component to actor class
 
-Then we add the core of the system to an actor, i.e. the *Planetesimal Component*. 
+Next, we add the core of the system to an actor class blueprint, i.e. the *Planetesimal Component*. 
 
 ![](images/Home/pasted_image.png)
 
@@ -46,7 +46,7 @@ Once the actor is instanced in the level, set the Star Map reference to the corr
 
 #### 3) Add Material Mixin to materials
 
-All objects within the atmospheric cloud effect need to have a material which implements the atmospheric scattering effect. The easiest way to implement this is by adding a single material function mixin node into the material. For opaque objects inside of the atmospheric cloud *MF_PlanetesimalSurfaceMixin* should be used, and the *MF_PlanetesimalSkyMixin* for rendering the effect on the translucent sky mesh. Here are some examples:
+All objects within the atmospheric cloud effect need to have a material which implements atmospheric scattering effect. The easiest way to implement this is by adding a single material function mixin node into the material. For opaque objects inside of the atmospheric cloud *MF_PlanetesimalSurfaceMixin* should be used, and the *MF_PlanetesimalSkyMixin* for rendering the effect on the translucent sky mesh. Depending on your existing materials you can use one of the provided functions, here are some examples of how this is achieved:
 
 ![](images/Home/pasted_image005.png)
 
@@ -56,7 +56,9 @@ All objects within the atmospheric cloud effect need to have a material which im
 
 #### 4) Link the Planetesimal Component with dynamic materials (using Planetesimal Material Component)
 
-Everything is set up by now. The only thing left is to propagate material parameters from the core *Planetesimal Component* to the materials using them. There are several approaches available for that but the easiest one is via the *Planetesimal Material Component* which is in essence an utility for dispatching material parameters to dynamic material instances which need them.
+The system is already set up by now. The only thing left is to propagate material parameters from the core *Planetesimal Component* to the materials using them. There are several approaches available for that but the easiest one is via the *Planetesimal Material Component* which is in essence an utility for dispatching material parameters to dynamic material instances which need them.
 
-Just add the *Planetesimal Material Component* to an actor with meshes, instantiate it in your level, select the actor containing the core *Planetesimal Component*, and switch the *Material Registration Method* to *"Register All"*.
+Just add the *Planetesimal Material Component* to an actor blueprint and instantiate the actor in your level as you normaly would. Then select the actor containing the core *Planetesimal Component* in the _Planetesimal_ Actor reference variable of the _Planetesimal Material Component_ and switch the *Material Registration Method* to *"Register All"*.
+
+Atmospheric effect should now be visible in editor, while playing in editor, and in packaged project as well. 
 

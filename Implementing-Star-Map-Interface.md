@@ -1,3 +1,5 @@
+A star map actor which implements StarMapInterface is an actor referenced by Planetesimal Component and serves as a source of information about illumination sources. The interface is defined as a generic query for location and color of a named sky object, but Planetesimal Component queries only for an object named "Sun".
+
 ### Basic Setup
 
 #### 1) Add the Star Map Interface
@@ -13,7 +15,7 @@ And that is all that needs to be done to get the Star Map's basic functionality 
 
 ### Advanced Setup
 
-Additionally if you want to be able to animate the sky (i.e. the Sun in particular) and want the chnages to propagate to the atmospheric scattering system, it is recomended that you setup the event dispatcher as well. It can easily be done in three steps:
+Additionally if you want to be able to animate the sky (i.e. the Sun in particular) and want the changes to propagate to the atmospheric scattering system, it is recommended that you setup the event dispatcher as well. It can easily be done in three steps:
 
 #### 1) Add an Event Dispatcher
 

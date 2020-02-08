@@ -252,6 +252,9 @@ Utility component for setting up dynamic material instances in both the editor a
 
 NOTE: Use of this component is optional. The atmospheric scattering effect can be set up without it. 
 
+***
+
+
 ![](images/User_Interface/pasted_image001.png)
 
 ### Planetesimal
@@ -294,6 +297,9 @@ Planetesimal Plugin Settings
 ----------------------------
 
 Project wide settings for Planetesimal Plugin.
+
+***
+
 
 ![](images/User_Interface/pasted_image.png)
 

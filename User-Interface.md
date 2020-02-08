@@ -3,11 +3,13 @@ Planetesimal Component
 
 Core component for setting up the atmospheric scattering effect properties.
 
+***
+
 ![](images/User_Interface/pasted_image002.png)
 
 ### Planetesimal Cache Actions
 
-#### Broadcast Cached Params
+#### Broadcast Cached Parameters
 
 Broadcasts cached material parameters to linked Planetesimal Material Components and calls raw update functions.
 
@@ -50,7 +52,7 @@ Mean temperature of the atmosphere. Together with surface gravity affects the ex
 
 ##### Surface Pressure [kPa]
 
-Mean atmospheric pressure on the surface of the planetesimal. Surface pressure defines the overal density of atmospheric gases which correlates directly to the amount of atmospheric light scattering.
+Mean atmospheric pressure on the surface of the planetesimal. Surface pressure defines the overall density of atmospheric gases which correlates directly to the amount of atmospheric light scattering.
 
 ##### Surface Density [g/cm^3] - READ ONLY
 
@@ -193,16 +195,16 @@ Resolution of a two-dimensional precalculated optical density map (rho map). Cal
 
 ##### Rho Integration Steps
 
-Number of light path integration steps for optical density map. Calculation time increases linearly with respect to number of integration steps. Indication for increasing this number is missing thin optical layer (tropopause or airglow layer) and/or color banding issuses concentric with respect to planetesimal's radial vector. Meaning that the thin atmospheric layer is not adequately sampled during integration process and shows aliasing issues as the ray angle varies.
+Number of light path integration steps for optical density map. Calculation time increases linearly with respect to number of integration steps. Indication for increasing this number is missing thin optical layer (tropopause or airglow layer) and/or color banding issues concentric with respect to planetesimal's radial vector. Meaning that the thin atmospheric layer is not adequately sampled during integration process and shows aliasing issues as the ray angle varies.
 
 ##### Phase Curves Resolution
 
-Resolution of scattering phase function curves. Increasing this value does not affect rho map calculation time but rather phase curves texture rendering time. The dependence is linear but the effect might be significant if manual update of slow params is performed (see [ManualUpdatesAndAnimations](images/ManualUpdatesAndAnimations.txt) for more). Indication of phase curves resolution issues is banding around the Sun location.
+Resolution of scattering phase function curves. Increasing this value does not affect rho map calculation time but rather phase curves texture rendering time. The dependence is linear but the effect might be significant if manual update of slow parameters is performed (see [ManualUpdatesAndAnimations](images/ManualUpdatesAndAnimations.txt) for more). Indication of phase curves resolution issues is banding around the Sun location.
 
 
 #### Body
 
-These properties are inherited from *Planetesimal Body Component* which serves not only for defining atmospheric properties but orbital motion and stellar map rendering as well. All of the properties in this section are tightly interconnected and recalculate in a meaningfull and intuitive way when any one of them changes. However, only *Mean Radius* and *Surface Gravity* are relevant to the atmosphere rendering. The rest are included for completeness.
+These properties are inherited from *Planetesimal Body Component* which serves not only for defining atmospheric properties but orbital motion and stellar map rendering as well. All of the properties in this section are tightly interconnected and recalculate in a meaningful and intuitive way when any one of them changes. However, only *Mean Radius* and *Surface Gravity* are relevant to the atmosphere rendering. The rest are included for completeness.
 
 ![](images/User_Interface/pasted_image012.png)
 
@@ -212,34 +214,34 @@ Mean radius of the celestial body.
 
 ##### Surface Gravity [m/s^2]
 
-Gravity at the srface of the planetesimal.
+Gravity at the surface of the planetesimal.
 
 
 ### Planetesimal Cached Parameters
 
-Read-only derived material parameters passed to dynamic material instances directly or through dispatching Planetesimal Material Component. Cached parameters are grouped into structures based on recomended update frequency.
+Read-only derived material parameters passed to dynamic material instances directly or through dispatching Planetesimal Material Component. Cached parameters are grouped into structures based on recommended update frequency.
 
-#### Cached Params Sun
+#### Cached Parameters Sun
 
 Sun Color and Location.
 
 ![](images/User_Interface/pasted_image003.png)
 
-#### Cached Params Persistent
+#### Cached Parameters Persistent
 
 Precalculated optical density (rho) map not intended to be changed very often since updating, loading or recalculating it can be slow.
 
 ![](images/User_Interface/pasted_image004.png)
 
-#### Cached Params Slow
+#### Cached Parameters Slow
 
 Phase curves texture and related material parameters which can be recalculated real-time but cost performance and should be updated wisely.
 
 ![](images/User_Interface/pasted_image006.png)
 
-#### Cached Params Fast
+#### Cached Parameters Fast
 
-Simple derived material parameters whic can be updated real-time without noticable performance impact. These values can be copy/pasted and used in [ManualUpdatesAndAnimations](images/ManualUpdatesAndAnimations.txt) to animate the atmosphere.
+Simple derived material parameters which can be updated real-time without noticeable performance impact. These values can be copy/pasted and used in [ManualUpdatesAndAnimations](images/ManualUpdatesAndAnimations.txt) to animate the atmosphere.
 
 ![](images/User_Interface/pasted_image007.png)
 
@@ -254,7 +256,7 @@ NOTE: Use of this component is optional. The atmospheric scattering effect can b
 
 ### Planetesimal
 
-A reference to an actor containing a single Planetesimal Component which defines the atmosphere properties. Can be changed in runtime via blueprints to transition an object from one planetesimal to another.
+A reference to an actor containing a single Planetesimal Component which defines the atmosphere properties. Can be changed in run-time via blueprints to transition an object from one planetesimal to another.
 
 ### MaterialRegistrationMethod
 
@@ -268,7 +270,7 @@ A method used for automatized dynamic material instances generation. Can be one 
 * **FullyManual ***[default]* - Manually register dynamic material instances via the **Register Material Instance** method
 
 
-NOTE: The default value (FullyManual) must be selected in the blueprint class. Only level instances should use other values otherwise unpredicted behavior can occur.
+NOTE: The default value (FullyManual) must be selected in the blueprint class. Only level instances should use other values otherwise unpredictable behavior can occur.
 
 ### MaterialSelecionList
 

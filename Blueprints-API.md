@@ -56,7 +56,7 @@ Samples and returns partial pressures of all gases, densities of all aerosols, a
 
 ### Update Event Dispatchers
 
-These event dispatchers are used primarily when ManuallyUpdate* switches are set to true and OnMaterial*ParametersChange interface functions are implemented, to broadcast the changes downstream.
+These event dispatchers are used primarily when ManuallyUpdate... switches are set to true and OnMaterialParams...Change interface functions are implemented, to broadcast the changes downstream.
 
 #### BroadcastSunParamsUpdate
 Planetesimal sun material parameters changed.
